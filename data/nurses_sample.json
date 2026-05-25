@@ -1,0 +1,132 @@
+[
+  {
+    "id": "N001",
+    "name": "张丽华",
+    "seniority": 10,
+    "preferences": {
+      "preferred_shifts": ["EARLY"],
+      "avoid_shifts": ["NIGHT"]
+    },
+    "special_constraints": {
+      "max_night_per_week": 1,
+      "max_consecutive_days": 5
+    }
+  },
+  {
+    "id": "N002",
+    "name": "王建国",
+    "seniority": 8,
+    "preferences": {
+      "preferred_shifts": ["MIDDLE"],
+      "avoid_shifts": []
+    },
+    "special_constraints": {
+      "max_night_per_week": 2,
+      "max_consecutive_days": 6
+    }
+  },
+  {
+    "id": "N003",
+    "name": "李秀英",
+    "seniority": 15,
+    "preferences": {
+      "preferred_shifts": ["EARLY", "MIDDLE"],
+      "avoid_shifts": ["NIGHT"]
+    },
+    "special_constraints": {
+      "max_night_per_week": 0,
+      "max_consecutive_days": 5
+    }
+  },
+  {
+    "id": "N004",
+    "name": "赵小红",
+    "seniority": 3,
+    "preferences": {
+      "preferred_shifts": [],
+      "avoid_shifts": []
+    },
+    "special_constraints": {
+      "max_night_per_week": 3,
+      "max_consecutive_days": 6
+    }
+  },
+  {
+    "id": "N005",
+    "name": "陈志强",
+    "seniority": 12,
+    "preferences": {
+      "preferred_shifts": ["NIGHT"],
+      "avoid_shifts": ["EARLY"]
+    },
+    "special_constraints": {
+      "max_night_per_week": 4,
+      "max_consecutive_days": 5
+    }
+  },
+  {
+    "id": "N006",
+    "name": "刘美琴",
+    "seniority": 6,
+    "preferences": {
+      "preferred_shifts": ["MIDDLE"],
+      "avoid_shifts": ["NIGHT"]
+    },
+    "special_constraints": {
+      "max_night_per_week": 2,
+      "max_consecutive_days": 6
+    }
+  },
+  {
+    "id": "N007",
+    "name": "孙伟明",
+    "seniority": 7,
+    "preferences": {
+      "preferred_shifts": ["EARLY"],
+      "avoid_shifts": []
+    },
+    "special_constraints": {
+      "max_night_per_week": 3,
+      "max_consecutive_days": 5
+    }
+  },
+  {
+    "id": "N008",
+    "name": "周晓燕",
+    "seniority": 4,
+    "preferences": {
+      "preferred_shifts": [],
+      "avoid_shifts": ["NIGHT"]
+    },
+    "special_constraints": {
+      "max_night_per_week": 1,
+      "max_consecutive_days": 6
+    }
+  },
+  {
+    "id": "N009",
+    "name": "吴海峰",
+    "seniority": 9,
+    "preferences": {
+      "preferred_shifts": ["MIDDLE", "NIGHT"],
+      "avoid_shifts": ["EARLY"]
+    },
+    "special_constraints": {
+      "max_night_per_week": 3,
+      "max_consecutive_days": 5
+    }
+  },
+  {
+    "id": "N010",
+    "name": "郑雅琴",
+    "seniority": 5,
+    "preferences": {
+      "preferred_shifts": ["EARLY", "MIDDLE"],
+      "avoid_shifts": []
+    },
+    "special_constraints": {
+      "max_night_per_week": 2,
+      "max_consecutive_days": 6
+    }
+  }
+]

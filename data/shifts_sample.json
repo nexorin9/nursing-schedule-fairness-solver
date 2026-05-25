@@ -1,0 +1,146 @@
+[
+  {
+    "id": "S001",
+    "date": "2026-05-25",
+    "shift_type": "EARLY",
+    "required_staff": 3
+  },
+  {
+    "id": "S002",
+    "date": "2026-05-25",
+    "shift_type": "MIDDLE",
+    "required_staff": 3
+  },
+  {
+    "id": "S003",
+    "date": "2026-05-25",
+    "shift_type": "NIGHT",
+    "required_staff": 2
+  },
+  {
+    "id": "S004",
+    "date": "2026-05-26",
+    "shift_type": "EARLY",
+    "required_staff": 3
+  },
+  {
+    "id": "S005",
+    "date": "2026-05-26",
+    "shift_type": "MIDDLE",
+    "required_staff": 3
+  },
+  {
+    "id": "S006",
+    "date": "2026-05-26",
+    "shift_type": "NIGHT",
+    "required_staff": 2
+  },
+  {
+    "id": "S007",
+    "date": "2026-05-27",
+    "shift_type": "EARLY",
+    "required_staff": 3
+  },
+  {
+    "id": "S008",
+    "date": "2026-05-27",
+    "shift_type": "MIDDLE",
+    "required_staff": 3
+  },
+  {
+    "id": "S009",
+    "date": "2026-05-27",
+    "shift_type": "NIGHT",
+    "required_staff": 2
+  },
+  {
+    "id": "S010",
+    "date": "2026-05-28",
+    "shift_type": "EARLY",
+    "required_staff": 3
+  },
+  {
+    "id": "S011",
+    "date": "2026-05-28",
+    "shift_type": "MIDDLE",
+    "required_staff": 3
+  },
+  {
+    "id": "S012",
+    "date": "2026-05-28",
+    "shift_type": "NIGHT",
+    "required_staff": 2
+  },
+  {
+    "id": "S013",
+    "date": "2026-05-29",
+    "shift_type": "EARLY",
+    "required_staff": 3
+  },
+  {
+    "id": "S014",
+    "date": "2026-05-29",
+    "shift_type": "MIDDLE",
+    "required_staff": 3
+  },
+  {
+    "id": "S015",
+    "date": "2026-05-29",
+    "shift_type": "NIGHT",
+    "required_staff": 2
+  },
+  {
+    "id": "S016",
+    "date": "2026-05-30",
+    "shift_type": "EARLY",
+    "required_staff": 3
+  },
+  {
+    "id": "S017",
+    "date": "2026-05-30",
+    "shift_type": "MIDDLE",
+    "required_staff": 3
+  },
+  {
+    "id": "S018",
+    "date": "2026-05-30",
+    "shift_type": "NIGHT",
+    "required_staff": 2
+  },
+  {
+    "id": "S019",
+    "date": "2026-05-31",
+    "shift_type": "EARLY",
+    "required_staff": 3
+  },
+  {
+    "id": "S020",
+    "date": "2026-05-31",
+    "shift_type": "MIDDLE",
+    "required_staff": 3
+  },
+  {
+    "id": "S021",
+    "date": "2026-05-31",
+    "shift_type": "NIGHT",
+    "required_staff": 2
+  },
+  {
+    "id": "S022",
+    "date": "2026-06-01",
+    "shift_type": "EARLY",
+    "required_staff": 3
+  },
+  {
+    "id": "S023",
+    "date": "2026-06-01",
+    "shift_type": "MIDDLE",
+    "required_staff": 3
+  },
+  {
+    "id": "S024",
+    "date": "2026-06-01",
+    "shift_type": "NIGHT",
+    "required_staff": 3
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "max_night_shifts_per_week": 3,
+  "max_consecutive_days": 5,
+  "min_rest_days_per_week": 1,
+  "max_seniority_gap": 3,
+  "holiday_rotation_years": 2,
+  "holidays": [
+    {
+      "name": "元旦",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "春节",
+      "date": "2026-02-12"
+    },
+    {
+      "name": "清明",
+      "date": "2026-04-04"
+    },
+    {
+      "name": "劳动节",
+      "date": "2026-05-01"
+    },
+    {
+      "name": "国庆节",
+      "date": "2026-10-01"
+    }
+  ],
+  "preference_penalty": 1,
+  "seniority_fairness_penalty": 10,
+  "min_shifts_per_week": 0,
+  "max_shifts_per_week": 10
+}

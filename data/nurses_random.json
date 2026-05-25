@@ -1,0 +1,182 @@
+[
+  {
+    "id": "N001",
+    "name": "朱桂英",
+    "seniority": 13,
+    "preferences": {
+      "preferred_shifts": [
+        2
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N002",
+    "name": "林建军",
+    "seniority": 20,
+    "preferences": {
+      "preferred_shifts": [
+        3
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N003",
+    "name": "王永强",
+    "seniority": 18,
+    "preferences": {
+      "preferred_shifts": [
+        0
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N004",
+    "name": "吴建华",
+    "seniority": 8,
+    "preferences": {
+      "preferred_shifts": [
+        2
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N005",
+    "name": "高志强",
+    "seniority": 18,
+    "preferences": {
+      "preferred_shifts": [
+        1
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N006",
+    "name": "罗国强",
+    "seniority": 8,
+    "preferences": {
+      "preferred_shifts": [
+        1
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N007",
+    "name": "高永强",
+    "seniority": 8,
+    "preferences": {
+      "preferred_shifts": [
+        1
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N008",
+    "name": "杨建华",
+    "seniority": 5,
+    "preferences": {
+      "preferred_shifts": [
+        1
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N009",
+    "name": "张伟明",
+    "seniority": 3,
+    "preferences": {
+      "preferred_shifts": [
+        1
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N010",
+    "name": "张国强",
+    "seniority": 1,
+    "preferences": {
+      "preferred_shifts": [
+        3
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N011",
+    "name": "张建军",
+    "seniority": 18,
+    "preferences": {
+      "preferred_shifts": [
+        2
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N012",
+    "name": "黄永强",
+    "seniority": 18,
+    "preferences": {
+      "preferred_shifts": [
+        1
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N013",
+    "name": "赵建军",
+    "seniority": 1,
+    "preferences": {
+      "preferred_shifts": [
+        3
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N014",
+    "name": "周国强",
+    "seniority": 10,
+    "preferences": {
+      "preferred_shifts": [
+        0
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  },
+  {
+    "id": "N015",
+    "name": "林桂英",
+    "seniority": 1,
+    "preferences": {
+      "preferred_shifts": [
+        1
+      ],
+      "avoid_shifts": []
+    },
+    "special_constraints": {}
+  }
+]
